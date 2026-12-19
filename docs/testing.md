@@ -1,6 +1,8 @@
 # Source contract testing and evidence
 
-Use PowerShell 7, .NET SDK 10, the .NET 8 runtime, an explicit Java 21 runtime for independent archival source fixtures and NativeAOT platform prerequisites (C/C++ compiler, linker and development libraries). Windows x64 also needs installed current .NET Framework and its x86 runtime. Restore uses committed lock files; API tooling is pinned in the repository tool manifest.
+Use PowerShell 7, the exact .NET SDK in [global.json](../global.json), the .NET 8 runtime, an explicit Java 21 runtime for independent archival source fixtures and NativeAOT platform prerequisites (C/C++ compiler, linker and development libraries). Windows x64 also needs installed current .NET Framework and its x86 runtime. Restore uses committed lock files; API tooling is pinned in the repository tool manifest.
+
+Source CI installs the SDK from `global.json`. Its patch version determines the NativeAOT compiler, linker and ASP.NET Core assets in the lock files. When updating the SDK, regenerate the solution locks and the locks for `tests/native-aot/NativeFixture.csproj` and `native/codecs/Fluent.Pdf.Codecs.Native.csproj` with `dotnet restore --force-evaluate`. Review the changed dependencies and verify all three restores with `--locked-mode`.
 
 ```powershell
 pwsh -File eng/validate-spec.ps1
