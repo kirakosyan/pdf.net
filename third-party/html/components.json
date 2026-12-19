@@ -5,16 +5,16 @@
   "components": [
     {
       "name": "Microsoft.Bcl.AsyncInterfaces",
-      "version": "10.0.13",
-      "packageSha256": "6b5580a4250caa42abe7c6938444283d04ea28fe956634648efafc291a935a78",
+      "version": "10.0.16",
+      "packageSha256": "bde6e975da89d97dbaa3d049219b63c2f64c5625ab91fb20f3dfaf9bcff75ff8",
       "licenseExpression": "MIT",
       "notices": [
         {
           "entry": "THIRD-PARTY-NOTICES.TXT",
-          "rawSha256": "6d15e10a101c6bfff2ab4429ed061bf76c456fc4b23ad6b03e0d0f8377148a21",
-          "length": 78041,
+          "rawSha256": "30223b42688d7bd349b4dcf0008ee14b4f2364a6a7fc504ee2e4276f873c7e20",
+          "length": 83209,
           "path": "third-party/html/THIRD-PARTY-NOTICES.Microsoft.NET.txt",
-          "sha256": "66f1d4e44973185519bb4aa8a9718eb22fc7af2cc532e3ae9cfc4c127ee7fc54"
+          "sha256": "3f444ebe8821cd7f1ed6c574ac29fff8c5b13424da97f9b72894812b5c390d46"
         }
       ],
       "role": "runtime dependency on applicable target frameworks",
@@ -117,16 +117,16 @@
     },
     {
       "name": "System.IO.Pipelines",
-      "version": "10.0.13",
-      "packageSha256": "5cab29bacbeee21ff054dcca2f40a20530752671aa96dd8514bb695773317220",
+      "version": "10.0.16",
+      "packageSha256": "8dde2b09afda3d8f30f1dd5057109e9137f2cf575639d9c968ee3391a78237b3",
       "licenseExpression": "MIT",
       "notices": [
         {
           "entry": "THIRD-PARTY-NOTICES.TXT",
-          "rawSha256": "6d15e10a101c6bfff2ab4429ed061bf76c456fc4b23ad6b03e0d0f8377148a21",
-          "length": 78041,
+          "rawSha256": "30223b42688d7bd349b4dcf0008ee14b4f2364a6a7fc504ee2e4276f873c7e20",
+          "length": 83209,
           "path": "third-party/html/THIRD-PARTY-NOTICES.Microsoft.NET.txt",
-          "sha256": "66f1d4e44973185519bb4aa8a9718eb22fc7af2cc532e3ae9cfc4c127ee7fc54"
+          "sha256": "3f444ebe8821cd7f1ed6c574ac29fff8c5b13424da97f9b72894812b5c390d46"
         }
       ],
       "role": "runtime dependency on applicable target frameworks",
@@ -165,16 +165,16 @@
     },
     {
       "name": "System.Text.Encodings.Web",
-      "version": "10.0.13",
-      "packageSha256": "6ea32156a8c5bd877a6cf109cc5c3482f98df4a0715d4f8dcdb3a50ba1a9a137",
+      "version": "10.0.16",
+      "packageSha256": "fe42ab593dd56a97ccca21b9d9cf7d372387ffcab1eb790222d83ca95f62a553",
       "licenseExpression": "MIT",
       "notices": [
         {
           "entry": "THIRD-PARTY-NOTICES.TXT",
-          "rawSha256": "6d15e10a101c6bfff2ab4429ed061bf76c456fc4b23ad6b03e0d0f8377148a21",
-          "length": 78041,
+          "rawSha256": "30223b42688d7bd349b4dcf0008ee14b4f2364a6a7fc504ee2e4276f873c7e20",
+          "length": 83209,
           "path": "third-party/html/THIRD-PARTY-NOTICES.Microsoft.NET.txt",
-          "sha256": "66f1d4e44973185519bb4aa8a9718eb22fc7af2cc532e3ae9cfc4c127ee7fc54"
+          "sha256": "3f444ebe8821cd7f1ed6c574ac29fff8c5b13424da97f9b72894812b5c390d46"
         }
       ],
       "role": "runtime dependency on applicable target frameworks",
@@ -183,16 +183,16 @@
     },
     {
       "name": "System.Text.Json",
-      "version": "10.0.13",
-      "packageSha256": "c36743c19c6e9d3e1f9ea8b38f724487b9fb8a959be53c621c9cc8ae93ba0b93",
+      "version": "10.0.16",
+      "packageSha256": "017dfc648fb2acd4d3d0e9e650a43725fdbedf2cd3cef9ce07da4246a9eee5ed",
       "licenseExpression": "MIT",
       "notices": [
         {
           "entry": "THIRD-PARTY-NOTICES.TXT",
-          "rawSha256": "6d15e10a101c6bfff2ab4429ed061bf76c456fc4b23ad6b03e0d0f8377148a21",
-          "length": 78041,
+          "rawSha256": "30223b42688d7bd349b4dcf0008ee14b4f2364a6a7fc504ee2e4276f873c7e20",
+          "length": 83209,
           "path": "third-party/html/THIRD-PARTY-NOTICES.Microsoft.NET.txt",
-          "sha256": "66f1d4e44973185519bb4aa8a9718eb22fc7af2cc532e3ae9cfc4c127ee7fc54"
+          "sha256": "3f444ebe8821cd7f1ed6c574ac29fff8c5b13424da97f9b72894812b5c390d46"
         }
       ],
       "role": "runtime dependency on applicable target frameworks",
